@@ -1,4 +1,4 @@
-The App will undergo many iterations with each new versions being governed by the user feedback, and thus the features of the final version is unclear. <br/>Therefore, this Final App features page will be updated regularly and, as of the current moment, the projected main features are as follows:
+The App will undergo many iterations with each new versions being governed by the user feedback, and thus the features of the final version is unclear. <br/>The final App features will be changed and updated regularly and below are the latest projected main features:
 
 <div>
 <table>
