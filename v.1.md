@@ -12,4 +12,4 @@ The App will have the following pages/activities:<br/>
 
 The wireframe looks as follows:<br/>
 
-
+[[Images\LaunchPage.png]]
