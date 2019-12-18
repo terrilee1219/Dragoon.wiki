@@ -10,6 +10,25 @@ The App will have the following pages/activities:<br/>
 * **Dragoon logo** page during loading phase
 * (if there is time) **Onboarding** page (series of visuals that explain how Dragoon works)
 
-The wireframe looks as follows:<br/>
+The wireframe looks as follows<br/>
 
-[[Images\LaunchPage.png]]
+**Launch/Loading logo page:**<br/>
+
+<div align="center">
+[[Images/LaunchPage.PNG]]
+</div>
+
+
+**Sign In page:**<br/>
+
+<div align="center">
+[[Images/SignIn1.PNG]]
+</div>
+
+**Alert page (home page):**
+
+<div align="center">
+[[Images/Alert1.PNG]]
+</div>
+
+
