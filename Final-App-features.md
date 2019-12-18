@@ -12,6 +12,12 @@ The App will undergo many iterations with each new versions being governed by th
       <td>Alert</td>
       <td>A physical button on the phone is pressed in a specific sequence (such that is difficult to mistakenly reproduce in the pocket for instance) The phone then immediately sends its geographical location every set time interval as well as unique user id to a given server</td>
     </tr>
+    <tr>
+      <td>2</td>
+      <td>Send alert notification to nearby users</td>
+      <td>a. Users of the app receive push notification of alerts nearby<br/>b. The alert position can be seen on the google map page of the app
+</td>
+    </tr>
 
   </table>
 </div>
