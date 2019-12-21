@@ -1,7 +1,7 @@
 The App will undergo many iterations with each new versions being governed by the user feedback, and thus the features of the final version is very much flexible. <br/>The final App features will be changed and updated regularly and below are the latest projected main features:
 
 
-For the Dragoon User version:
+For the Dragoon User edition:
 
 <div>
 <table>
@@ -41,4 +41,4 @@ For the Dragoon User version:
 </div>
 
 
-For the Dragoon Officer version:
+For the Dragoon Officer edition:
