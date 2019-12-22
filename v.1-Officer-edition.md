@@ -10,4 +10,4 @@ The App will have the following features:<br/>
 The App will have the following pages/activities:
 
 * Launch page:<br/>
-[[Images/iPhone X-XS-11 Pro \342\200\223 1.png]]
+[[Images/Standby.png]]
