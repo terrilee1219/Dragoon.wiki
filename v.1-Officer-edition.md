@@ -65,7 +65,7 @@ The wireframe of the pages look as follows:
 
 * **Launch page:**<br/>
 <div align="center">
-[[Images/LaunchPageOfficer.png]]
+[[Images/LaunchPageOfficer.png | width=50]]
 </div>
 <br/>
 
