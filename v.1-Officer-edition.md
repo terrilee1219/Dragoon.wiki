@@ -9,5 +9,23 @@ The App will have the following features:<br/>
 
 The App will have the following pages/activities:
 
-* Launch page:<br/>
-[[Images/Standby.png]]
+* **Launch page:**<br/>
+<div align="center">
+<img src="/Images/LaunchPageOfficer.png"/>
+
+</div>
+<br/>
+
+* **Sign in page:**<br/>
+<div align="center">
+[[Images/SignInOfficer.png]]
+</div>
+
+* **Mode of transport page:**<br/>
+<div align="center">
+[[Images/ModeOfTransport.png]]
+</div>
+
+img[src *=#wireframe]{
+border-style:solid;
+}
