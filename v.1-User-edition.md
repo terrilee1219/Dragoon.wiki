@@ -27,7 +27,7 @@ The App will have the following pages/activities:<br/>
 </tr>
 <tr>
 <td>4</td>
-<td>Feedback</td>
+<td>Feedback (if we have time)</td>
 <td>a. This page allows users to send feedback to our email server. They have the option to grade the program using a 5 star system.</td>
 </tr>
 </tbody>
