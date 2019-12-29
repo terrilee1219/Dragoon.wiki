@@ -48,10 +48,20 @@ The wireframe looks as follows<br/>
 [[Images/SignIn1.PNG]]
 </div>
 
-**Alert page (home page):**
+**Main page (home page):**
 
 <div align="center">
-[[Images/Alert1.PNG]]
+[[Images/Main.png]]
 </div>
 
+
+**Alert trigger page:**
+<div align="center">
+[[Images/AlertMode.png]]
+</div>
+
+**Test Alert trigger page:**
+<div align="center">
+[[Images/TestMode.png]]
+</div>
 
