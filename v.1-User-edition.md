@@ -65,3 +65,7 @@ The wireframe looks as follows<br/>
 [[Images/TestMode.png]]
 </div>
 
+**View protected zone page:**
+<div align="center">
+[[Images/protectZoneMap1.PNG]]
+</div>
