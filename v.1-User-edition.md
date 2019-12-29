@@ -1,8 +1,6 @@
-The focus for v.1 of the Dragoon app is to create an MVP or a Minimally Viable Product. <br/>This version will only include the most important core feature that the App was designed for in the first place.<br/> The desired launch date is mid February and so time is ticking...
+The focus for v.1 of the Dragoon app is to create an MVP or a Minimally Viable Product. <br/>This version will only include the most important core feature that the App was designed for in the first place.<br/> The desired launch date is mid February and so time is ticking...<br/>
+The plan is to launch the app for testing at one of the residences in UCT. The app will undergo many changes during this phase.
 
-
-The App will have the following features:<br/>
-* **Alert**
 
 The App will have the following pages/activities:<br/>
 <table>
@@ -20,11 +18,11 @@ The App will have the following pages/activities:<br/>
 <tr>
 <td>2</td>
 <td>Main</td>
-<td>a. Option to toggle Alert mode and Test mode. The Alert mode needs to be toggled on to activate the Alert protocol/listener. The Test mode allows testing of the protocol and does not send any data to server. It returns simply returns a message on to the screen</td>
+<td>a. Option to open Alert mode and Test mode and protected zone map</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Logo page</td>
+<td>App landing page</td>
 <td>This is a page that is loaded when the app is starting up. It contains the logo and the version number</td>
 </tr>
 <tr>
@@ -37,7 +35,7 @@ The App will have the following pages/activities:<br/>
 
 The wireframe looks as follows<br/>
 
-**Launch/Loading logo page:**<br/>
+**Landing page:**<br/>
 
 <div align="center">
 [[Images/LaunchPage.PNG]]
