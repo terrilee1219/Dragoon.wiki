@@ -3,5 +3,9 @@ The version 1 of the officer app is only going to be the bare minimum of the ful
 - the Alert signal (which includes location, user id) from the user is directed to our server and the server notifies the security central station
 - the central station receives the location and the basic user information from our server and the ground station alerts the CPS officers on duty using the communication medium already in use such as walkie talkies
 
-The Officer edition of Dragoon for version 1 is a very simple app that simply receives location and user information.
+The Officer edition of Dragoon for version 1 is a very simple app that simply receives location and user information.<br/>
+The wireframe for the app looks as follows:
+
+- **Landing page:**
+
 
