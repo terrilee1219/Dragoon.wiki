@@ -7,5 +7,12 @@ The Officer edition of Dragoon for version 1 is a very simple app that simply re
 The wireframe for the app looks as follows:
 
 - **Landing page:**
+<div align="center">
+[[Images/landingPage.png]]
+</div>
 
 
+- **No alerts received yet:**
+<div align="center">
+[[Images/NoAlert.png]]
+</div>
